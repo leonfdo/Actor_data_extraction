@@ -1,0 +1,14 @@
+[project]
+name = "imdb-scraper"
+version = "0.1.0"
+description = "A Python script to scrape information about actors from their IMDb pages"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+    "lxml>=4.9.0",
+]
+
+[project.scripts]
+imdb-scraper = "imdb_scraper:main"
